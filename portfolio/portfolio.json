@@ -1,0 +1,10 @@
+[
+    {
+        "symbol":"AAPL",
+        "sector":"Technology",
+        "quantity":13,
+        "purchase_price":1202.57,
+        "total_invested":15633.41,
+        "purchase_date":"2022-03-12"
+    }
+]
